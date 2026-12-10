@@ -4,7 +4,7 @@
 const RESUME_DATA = {
     name: "Varun D Magar",
     subtitle: "Software Engineer building scalable backend systems, cloud infrastructure, and distributed applications.",
-    profileImage: "profile.jpg",
+    profileImage: "Varun23.in.jpg",
     location: {
         name: "Mysore, Karnataka, India",
         url: "https://www.google.com/maps/place/Mysore"
@@ -18,7 +18,7 @@ const RESUME_DATA = {
         { type: "portfolio", url: "https://varun23.in/", label: "Varun23.in - Portfolio" }
     ],
 
-    about: "I'm a pre-final year Computer Science student at the National Institute of Engineering, Mysore (Class of 2027), specializing in backend systems, cloud infrastructure, and distributed architectures. I build production-grade software — from cloud-to-edge IoT platforms to containerized microservices to scalable APIs serving thousands of requests. I've maintained a 650+ day coding streak, earned LeetCode Knight rank (top 5% globally) with 700+ problems solved, and shipped systems that have won awards at national-level expos. My focus is on building reliable, scalable systems that solve real problems — whether that's optimizing database performance, designing fault-tolerant architectures, or automating deployments. Currently exploring Kubernetes, distributed tracing, and system design patterns. Open to SDE, Cloud Engineer, DevOps Engineer, and Full-Stack Developer internship opportunities.",
+    about: "I'm a final year Computer Science student at the National Institute of Engineering, Mysore (Class of 2027), specializing in backend systems, cloud infrastructure, and distributed architectures. I build production-grade software, from cloud-to-edge IoT platforms to containerized microservices to scalable APIs serving thousands of requests. I've maintained a 700+ day active coding streak, earned LeetCode Knight rank (top 5% globally) with 700+ problems solved, and shipped systems that have won awards at national-level expos. My focus is on building reliable, scalable systems that solve real problems, whether that's optimizing database performance, designing fault-tolerant architectures, or automating deployments. Currently exploring Kubernetes, distributed tracing, and system design patterns. Open to SDE, Cloud Engineer, DevOps Engineer, and Full-Stack Developer internship opportunities.",
 
     education: [
         {
@@ -31,10 +31,7 @@ const RESUME_DATA = {
         }
     ],
 
-    competitiveProgramming: [
-        '<strong>LeetCode Knight (Top 5% globally):</strong> Peak rating 2116; solved 700+ problems spanning dynamic programming, graph algorithms, and system design patterns. | <a href="https://leetcode.com/u/VA-run23/" target="_blank" class="hover:underline">leetcode.com/u/VA-run23</a>',
-        '<strong>650+ day active coding streak</strong> across GitHub, LeetCode, and GeeksforGeeks — consistent discipline in problem-solving, debugging, and continuous technical growth.'
-    ],
+
 
     projects: [
         {
@@ -105,7 +102,7 @@ const RESUME_DATA = {
     ],
 
     achievements: [
-        '<strong>LeetCode Knight (Top 5% globally):</strong> Peak rating 2116; 700+ problems solved; 650+ day active coding streak.',
+        '<strong>LeetCode Knight (Top 5% globally):</strong> Peak rating 2116; 700+ problems solved; 700+ day active coding streak.',
         '<strong>IoT Project Expo 2026:</strong> 3rd place among 25+ teams for PrintBridge — Institution\'s Innovation Council (IIC), AICTE.',
         '<strong>Innovista 2.0:</strong> Bronze medal (3rd place) among 50+ teams at National Institute of Engineering, Mysuru.',
         'Published 20+ technical articles on backend engineering, system design, and software development through <a href="https://vskript.netlify.app/profile/2" target="_blank" class="hover:underline">VSKript</a>.',

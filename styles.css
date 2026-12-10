@@ -9,6 +9,7 @@
 }
 
 html {
+    font-size: 17px;
     line-height: 1.3;
     -webkit-text-size-adjust: 100%;
     -moz-tab-size: 4;
@@ -296,6 +297,10 @@ ul {
     max-width: 42rem;
 }
 
+.max-w-2xl-plus {
+    max-width: 46.2rem;
+}
+
 .space-y-8>*+* {
     margin-top: 0.25rem;
 }
@@ -481,6 +486,11 @@ ul {
 .size-28 {
     width: 7rem;
     height: 7rem;
+}
+
+.size-31 {
+    width: 7.7rem;
+    height: 7.7rem;
 }
 
 .aspect-square {

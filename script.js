@@ -49,12 +49,12 @@ function renderHeader(d) {
     return `
     <div class="flex items-center justify-between">
         <div class="flex-1 space-y-1.5">
-            <span class="relative flex shrink-0 overflow-hidden rounded-xl sm:hidden size-28">
+            <span class="relative flex shrink-0 overflow-hidden rounded-xl sm:hidden size-31">
                 <img class="aspect-square h-full w-full" alt="${d.name}" src="${d.profileImage}">
             </span>
             <h1 class="text-2xl font-bold sm:!mt-0">${d.name}</h1>
             <p class="max-w-md text-pretty font-mono text-sm text-muted-foreground print:text-[12px]">${d.subtitle}</p>
-            <div class="flex-col space-y-1.5 max-w-md items-center text-pretty font-mono text-xs text-muted-foreground print:text-[12px]">
+            <div class="flex-col space-y-1.5 max-w-md items-center text-pretty font-mono text-sm text-muted-foreground print:text-[12px]">
                 <a class="flex gap-x-1.5 align-baseline leading-none hover:underline print:underline" href="${d.location.url}" target="_blank">
                     ${ICONS.mapPin} ${d.location.name}
                 </a>
@@ -66,7 +66,7 @@ function renderHeader(d) {
                 ${socialBtns}
             </div>
         </div>
-        <span class="relative shrink-0 overflow-hidden rounded-xl hidden sm:flex size-28">
+        <span class="relative shrink-0 overflow-hidden rounded-xl hidden sm:flex size-31">
             <img class="aspect-square h-full w-full" alt="${d.name}" src="${d.profileImage}">
         </span>
     </div>`;
@@ -90,7 +90,7 @@ function renderEducation(d) {
                 </div>
                 <h4 class="font-mono text-sm leading-none print:text-[12px]">${e.degree}</h4>
             </div>
-            <div class="text-pretty font-mono text-muted-foreground mt-1 text-xs print:text-[10px]">
+            <div class="text-pretty font-mono text-muted-foreground mt-1 text-sm print:text-[12px]">
                 <ul class="list-disc pl-3">${e.details.map(d => `<li>${d}</li>`).join('')}</ul>
             </div>
         </div>`).join('');
@@ -99,17 +99,6 @@ function renderEducation(d) {
     <section class="flex min-h-0 flex-col gap-y-3" id="education">
         <h2 class="text-xl font-bold">Education</h2>
         ${items}
-    </section>`;
-}
-
-function renderCompetitiveProgramming(d) {
-    const items = d.competitiveProgramming.map(b => `<li>${b}</li>`).join('');
-    return `
-    <section class="flex min-h-0 flex-col gap-y-3">
-        <h2 class="text-xl font-bold">Competitive Programming</h2>
-        <div class="text-pretty font-mono text-sm text-muted-foreground print:text-[12px]">
-            <ul class="list-disc pl-3">${items}</ul>
-        </div>
     </section>`;
 }
 
@@ -126,7 +115,7 @@ function renderProjectCard(p) {
             </div>
             <h4 class="font-mono text-sm leading-none print:text-[12px]">${p.role}</h4>
         </div>
-        <div class="text-pretty font-mono text-muted-foreground mt-1 text-xs print:text-[10px]">
+        <div class="text-pretty font-mono text-muted-foreground mt-1 text-sm print:text-[12px]">
             <ul class="list-disc pl-3">${bullets}</ul>
         </div>
     </div>`;
@@ -147,8 +136,8 @@ function renderAdditionalCard(p) {
                         <span class="size-1 rounded-full bg-green-500"></span>
                     </a>
                 </h3>
-                <div class="hidden font-mono text-xs underline print:visible">${p.displayUrl}</div>
-                <p class="text-muted-foreground font-mono text-xs print:text-[10px]">${p.description}</p>
+                <div class="hidden font-mono text-sm underline print:visible">${p.displayUrl}</div>
+                <p class="text-muted-foreground font-mono text-sm print:text-[12px]">${p.description}</p>
             </div>
         </div>
         <div class="text-pretty font-mono text-sm text-muted-foreground mt-auto flex">
@@ -266,11 +255,10 @@ function renderResume(data) {
     // Render resume body
     const root = document.getElementById('resume-root');
     root.innerHTML = `
-        <section class="mx-auto w-full max-w-2xl space-y-8 bg-white print:space-y-4">
+        <section class="mx-auto w-full max-w-2xl-plus space-y-8 bg-white print:space-y-4">
             ${renderHeader(data)}
             ${renderAbout(data)}
             ${renderEducation(data)}
-            ${renderCompetitiveProgramming(data)}
             ${renderProjects(data)}
             ${renderSkills(data)}
             ${renderAchievements(data)}
